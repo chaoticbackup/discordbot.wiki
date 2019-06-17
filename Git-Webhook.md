@@ -15,3 +15,5 @@ done
 
 Make sure port 1337 is open for tcp (on aws the payload is http), and then run:  
 ``npm run gitauto``
+
+Go into the repository settings, then under "Webhooks" create a new Webhook with a payload of your server's url. 
